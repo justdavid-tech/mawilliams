@@ -14,7 +14,7 @@ const NAV_LINKS = [
 
 const GROUP_ENTITIES = [
   { name: "M.A. Williams & Co. UK", role: "The architect — IP, education, advisory, international contracting.", href: "/" },
-  { name: "M.A. Williams & Co Nigeria", role: "The active African Arm - assets and local investments", href: "/" },
+  { name: "M.A.W & CO LTD (RC 9629962)", role: "The active African Arm - assets and local investments", href: "/" },
   { name: "Lambert Willis Nigeria", role: "The active African arm — operations ", href: "/portfolio" },
   { name: "Gartner Callaway Group", role: "The operator — sustainability services & farm production.", href: "/portfolio" },
   { name: "Shaishen Foods - Hibiscus Estate JV", role: "200ha regenerative estate, Ogun State.", href: "/portfolio" },
@@ -22,12 +22,12 @@ const GROUP_ENTITIES = [
 ];
 
 const INSTITUTE_LINKS = [
-  { label: "About the Institute", href: "/institute" },
-  { label: "The Four Schools", href: "/institute#schools" },
-  { label: "Physical Advantage™", href: "/institute#physical-advantage" },
-  { label: "Bankable Blueprints™", href: "/institute#blueprints" },
-  { label: "Delivery Formats", href: "/institute#delivery" },
-  { label: "Institutional Licensing", href: "/institute#licensing" },
+  { label: "About the Institute", href: "https://mawinstitute.org" },
+  { label: "The Four Schools", href: "https://mawinstitute.org" },
+  { label: "Physical Advantage™", href: "https://mawinstitute.org" },
+  { label: "Bankable Blueprints™", href: "https://mawinstitute.org" },
+  { label: "Delivery Formats", href: "https://mawinstitute.org" },
+  { label: "Institutional Licensing", href: "https://mawinstitute.org" },
 ];
 
 const SOCIALS = [
@@ -369,7 +369,7 @@ export default function Footer() {
             <p className="footer-col-heading">The Institute</p>
             <ul role="list">
               {INSTITUTE_LINKS.map((l) => (
-                <li key={l.label}><a href={l.href}>{l.label}</a></li>
+                <li key={l.label}><a href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a></li>
               ))}
             </ul>
           </div>
