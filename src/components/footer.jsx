@@ -13,7 +13,7 @@ const NAV_LINKS = [
 ];
 
 const GROUP_ENTITIES = [
-  { name: "M.A. Williams & Co. UK", role: "The architect — IP, education, advisory, international contracting.", href: "/" },
+  { name: "M.A. Williams & Co. International", role: "The architect — IP, education, advisory, international contracting.", href: "/" },
   { name: "M.A.W & CO LTD (RC 9629962)", role: "The active African Arm - assets and local investments", href: "/" },
   { name: "Lambert Willis Nigeria", role: "The active African arm — operations ", href: "/portfolio" },
   { name: "Gartner Callaway Group", role: "The operator — sustainability services & farm production.", href: "/portfolio" },
