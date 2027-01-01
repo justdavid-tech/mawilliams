@@ -18,7 +18,7 @@ const WHY_US = [
   {
     num: "03",
     title: "Field delivery infrastructure",
-    body: "We don't just design programmes. We deliver them. Through Gartner Callaway's field services team in southwest Nigeria using CropX sensors, irrigation infrastructure, trained agronomists, and mobile equipment we can execute what we design.",
+    body: "We don't just design programmes. We deliver them. Through Lambert Willis Limited's field services team in southwest Nigeria using CropX sensors, irrigation infrastructure, trained agronomists, and mobile equipment we can execute what we design.",
   },
   {
     num: "04",
@@ -346,7 +346,7 @@ function WhatWeNeed() {
             <div className="pt-accountability-note">
               <span className="pt-accountability-label">Field delivery infrastructure</span>
               <p className="pt-accountability-body">
-                Programmes are executed through Gartner Callaway's field services team in southwest Nigeria CropX sensors, irrigation infrastructure, trained agronomists, mobile equipment. We design and we deliver. The Institute handles M&E training components and certification documentation for donor reporting.
+                Programmes are executed through Lambert Willis Limited's field services team in southwest Nigeria CropX sensors, irrigation infrastructure, trained agronomists, mobile equipment. We design and we deliver. The Institute handles M&E training components and certification documentation for donor reporting.
               </p>
             </div>
           </div>

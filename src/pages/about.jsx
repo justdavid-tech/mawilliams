@@ -28,13 +28,13 @@ const ROLES = [
 
 const GROUP = [
   {
-    name: "M.A. Williams & Co. UK",
+    name: "M.A. Williams & Co. International",
     role: "The architect.",
     desc: "IP, education, advisory, international contracting, and personal brand anchor. The apex of the structure.",
-    tag: "London",
+    tag: "International",
   },
   {
-    name: "M.A. Williams & Co. Nigeria",
+    name: "M.A.W & CO LTD (RC 9629962)",
     role: "The Nigerian HoldCo.",
     desc: "Local institutional anchor, Holds Nigerian land, property, and assets. Owns Lambert Willis.",
     tag: "Nigeria",
@@ -268,7 +268,7 @@ function GroupStructure() {
         <div className={`investor-note ${visible ? "anim-in" : ""}`} style={{ animationDelay: "0.42s" }}>
           <span className="investor-note-label" aria-hidden="true">For investors & partners</span>
           <p className="investor-note-body">
-            The separation of IP (M.A. Williams UK), (Lambert Willis), and (Gartner Callaway) is intentional and protective. If you invest in or partner with any part of the group, you are engaging with a properly governed, structurally sound entity, not an ad hoc arrangement.
+            The separation of IP (M.A. Williams & Co. International), (Lambert Willis), and (Gartner Callaway) is intentional and protective. If you invest in or partner with any part of the group, you are engaging with a properly governed, structurally sound entity, not an ad hoc arrangement.
           </p>
         </div>
       </div>
@@ -407,7 +407,7 @@ function ClosingCTA() {
           </h2>
           <div className="cta-buttons">
             <a href="/gateway" className="cta-btn-primary">Advisory</a>
-            <a href="/institute" className="cta-btn-secondary">Explore the Institute</a>
+            <a href="https://mawinstitute.org" target="_blank" rel="noopener noreferrer" className="cta-btn-secondary">Explore the Institute</a>
             <a href="/contact" className="cta-btn-ghost">Contact Us</a>
           </div>
         </div>

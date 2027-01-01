@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
 
 /* ─────────────────────────────────────────
    DATA
@@ -174,12 +173,12 @@ function Hero() {
             We don't teach from textbooks. We teach from farms.
           </p>
           <div style={{ display: "flex", gap: 12, marginTop: 28, flexWrap: "wrap" }}>
-            <Link to="/institute/courses" className="hero-cta-primary"
+            <a href="https://mawinstitute.org/courses" target="_blank" rel="noopener noreferrer" className="hero-cta-primary"
               onMouseEnter={e => { e.currentTarget.style.background = "#d9b85c"; e.currentTarget.style.transform = "translateY(-2px)"; }}
               onMouseLeave={e => { e.currentTarget.style.background = "var(--gold)"; e.currentTarget.style.transform = "none"; }}>
               Explore Courses
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
-            </Link>
+            </a>
           </div>
         </div>
       </div>

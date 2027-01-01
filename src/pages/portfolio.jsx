@@ -8,8 +8,8 @@ const GROUP_ENTITIES = [
     id: "maw",
     num: "01",
     role: "The Architect",
-    name: "M.A. Williams & Co. UK",
-    hq: "London, UK",
+    name: "M.A. Williams & Co. International",
+    hq: "International",
     type: "Advisory Group",
     desc: "The apex of the group. Holds the IP, owns the Institute, governs the brand, contracts internationally, and provides the advisory practice. UK-registered under English law.",
     pillars: ["IP & Trademarks", "M.A. Williams Institute", "Advisory", "International Contracting"],
@@ -19,7 +19,7 @@ const GROUP_ENTITIES = [
     id: "maw-ng",
     num: "02",
     role: "The Nigerian HoldCo",
-    name: "M.A. Williams & Co. Nigeria",
+    name: "M.A.W & CO LTD (RC 9629962)",
     hq: "Lagos, Nigeria",
     type: "Local institutional anchor",
     desc: "The Nigerian HoldCo. Local institutional anchor for Advisory Group. Holds Nigerian land, property, and assets. Provides the Nigerian institutional presence of the group.",
@@ -208,7 +208,7 @@ function TheGroup() {
             <div>
               <span className="pef-role">The Architect</span>
               <h3 className="pef-name">M.A. Williams & Co.</h3>
-              <span className="pef-hq">London, United Kingdom · UK Registered</span>
+              <span className="pef-hq">International</span>
             </div>
           </div>
           <div className="pef-right">
@@ -423,7 +423,7 @@ function ClosingCTA() {
           </p>
           <div className="port-cta-btns">
             <a href="/gateway" className="pcta-btn-gold">Advisory</a>
-            <a href="/institute" className="pcta-btn-green">Explore the Institute</a>
+            <a href="https://mawinstitute.org" target="_blank" rel="noopener noreferrer" className="pcta-btn-green">Explore the Institute</a>
             <a href="/contact" className="pcta-btn-ghost">Contact Us</a>
           </div>
         </div>

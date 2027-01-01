@@ -198,18 +198,6 @@ function Hero() {
           </p>
         </div>
 
-        <div className={`ct-hero-right ${vis ? "ct-vis-right" : ""}`}>
-          <div className="ct-hero-card" style={{ marginTop: 12 }}>
-            <p className="ct-hero-card-label">Gartner Callaway</p>
-            <p className="ct-hero-card-body">
-              For field delivery, agribusiness services, and operational enquiries related to
-              Gartner Callaway Group.
-            </p>
-            <a href="https://www.gartnercallaway.com" target="_blank" rel="noopener noreferrer" className="ct-hero-card-link">
-              gartnercallaway.com →
-            </a>
-          </div>
-        </div>
       </div>
 
       <div className="ct-inner ct-hero-rule-wrap" aria-hidden="true">
@@ -530,7 +518,7 @@ function ClosingCTA() {
           </h2>
           <div className="ct-cta-btns">
             <a href="/gateway" className="ct-btn-gold">Advisory</a>
-            <a href="/institute" className="ct-btn-green">The Institute</a>
+            <a href="https://mawinstitute.org" target="_blank" rel="noopener noreferrer" className="ct-btn-green">The Institute</a>
             <a href="/partners" className="ct-btn-ghost">Partner With Us</a>
           </div>
         </div>

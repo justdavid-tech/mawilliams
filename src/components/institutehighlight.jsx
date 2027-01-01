@@ -404,8 +404,8 @@ export default function InstituteHighlight() {
               other platform owns the farms. Every student leaves with a deployable plan, not just a certificate.
             </p>
             <div className="ih-cta-buttons">
-              <a href="/institute" className="btn-gold">Explore the Institute</a>
-              <a href="/institute/courses" className="btn-outline">View Courses</a>
+              <a href="https://mawinstitute.org" target="_blank" rel="noopener noreferrer" className="btn-gold">Explore the Institute</a>
+              <a href="https://mawinstitute.org/courses" target="_blank" rel="noopener noreferrer" className="btn-outline">View Courses</a>
             </div>
           </div>
 

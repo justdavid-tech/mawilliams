@@ -12,7 +12,7 @@ const FUNCTIONS = [
     num: "01",
     icon: ShieldCheck,
     title: "IP & Brand Stewardship",
-    body: "We own and protect the intellectual assets that give the group its competitive advantage trademarks, proprietary methodologies, SOP libraries, curriculum frameworks, and technology licensing agreements. The knowledge that Gartner Callaway deploys in the field, the curriculum the Institute teaches, and the brand equity carried by every entity in the group are held and governed here.",
+    body: "We own and protect the intellectual assets that give the group its competitive advantage trademarks, proprietary methodologies, SOP libraries, curriculum frameworks, and technology licensing agreements. The knowledge that Lambert Willis Limited deploys in the field, the curriculum the Institute teaches, and the brand equity carried by every entity in the group are held and governed here.",
     tags: [
       "Trademarks",
       "Proprietary SOPs",
@@ -74,7 +74,7 @@ const FUNCTIONS = [
     num: "05",
     icon: Layers3,
     title: "Group Architecture & Legacy",
-    body: "M.A. Williams & Co. is the apex of a multi-entity group built for longevity, not convenience. M.A Williams & Co Nigeria holds the African assets and represents the group in African ventures. Gartner Callaway delivers the services. The Institute disseminates the knowledge. M.A. Williams holds the architecture together protecting the IP, anchoring the brand, and ensuring that the intellectual work of a lifetime outlasts any single venture.",
+    body: "M.A. Williams & Co. is the apex of a multi-entity group built for longevity, not convenience. M.A.W & CO LTD (RC 9629962) holds the African assets and represents the group in African ventures. Lambert Willis Limited delivers the services. The Institute disseminates the knowledge. M.A. Williams holds the architecture together protecting the IP, anchoring the brand, and ensuring that the intellectual work of a lifetime outlasts any single venture.",
     tags: [
       "Lambert Willis",
       "Gartner Callaway",

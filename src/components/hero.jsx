@@ -513,7 +513,7 @@ export default function Hero() {
             </p>
  
             <div className={`hero-ctas ${visible ? "in" : ""}`}>
-              <a href="/institute" className="btn-primary">
+              <a href="https://mawinstitute.org" target="_blank" rel="noopener noreferrer" className="btn-primary">
                 Explore the Institute
                 <span className="btn-arrow" aria-hidden="true">→</span>
               </a>
