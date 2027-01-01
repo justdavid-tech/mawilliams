@@ -34,7 +34,7 @@ const GROUP = [
     tag: "London",
   },
   {
-    name: "M.A. Williams & Co. Nigeria",
+    name: "M.A.W & CO LTD (RC 9629962)",
     role: "The Nigerian HoldCo.",
     desc: "Local institutional anchor, Holds Nigerian land, property, and assets. Owns Lambert Willis.",
     tag: "Nigeria",
@@ -407,7 +407,7 @@ function ClosingCTA() {
           </h2>
           <div className="cta-buttons">
             <a href="/gateway" className="cta-btn-primary">Advisory</a>
-            <a href="/institute" className="cta-btn-secondary">Explore the Institute</a>
+            <a href="https://mawinstitute.org" target="_blank" rel="noopener noreferrer" className="cta-btn-secondary">Explore the Institute</a>
             <a href="/contact" className="cta-btn-ghost">Contact Us</a>
           </div>
         </div>

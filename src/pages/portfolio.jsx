@@ -19,7 +19,7 @@ const GROUP_ENTITIES = [
     id: "maw-ng",
     num: "02",
     role: "The Nigerian HoldCo",
-    name: "M.A. Williams & Co. Nigeria",
+    name: "M.A.W & CO LTD (RC 9629962)",
     hq: "Lagos, Nigeria",
     type: "Local institutional anchor",
     desc: "The Nigerian HoldCo. Local institutional anchor for Advisory Group. Holds Nigerian land, property, and assets. Provides the Nigerian institutional presence of the group.",
@@ -423,7 +423,7 @@ function ClosingCTA() {
           </p>
           <div className="port-cta-btns">
             <a href="/gateway" className="pcta-btn-gold">Advisory</a>
-            <a href="/institute" className="pcta-btn-green">Explore the Institute</a>
+            <a href="https://mawinstitute.org" target="_blank" rel="noopener noreferrer" className="pcta-btn-green">Explore the Institute</a>
             <a href="/contact" className="pcta-btn-ghost">Contact Us</a>
           </div>
         </div>
