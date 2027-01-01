@@ -208,7 +208,7 @@ function TheGroup() {
             <div>
               <span className="pef-role">The Architect</span>
               <h3 className="pef-name">M.A. Williams & Co.</h3>
-              <span className="pef-hq">London, United Kingdom · UK Registered</span>
+              <span className="pef-hq">International</span>
             </div>
           </div>
           <div className="pef-right">
