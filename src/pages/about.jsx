@@ -31,7 +31,7 @@ const GROUP = [
     name: "M.A. Williams & Co. International",
     role: "The architect.",
     desc: "IP, education, advisory, international contracting, and personal brand anchor. The apex of the structure.",
-    tag: "London",
+    tag: "International",
   },
   {
     name: "M.A.W & CO LTD (RC 9629962)",
