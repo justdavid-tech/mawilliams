@@ -530,7 +530,7 @@ function ClosingCTA() {
           </h2>
           <div className="ct-cta-btns">
             <a href="/gateway" className="ct-btn-gold">Advisory</a>
-            <a href="/institute" className="ct-btn-green">The Institute</a>
+            <a href="https://mawinstitute.org" target="_blank" rel="noopener noreferrer" className="ct-btn-green">The Institute</a>
             <a href="/partners" className="ct-btn-ghost">Partner With Us</a>
           </div>
         </div>
