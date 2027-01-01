@@ -237,10 +237,10 @@ export default function TermsOfUse() {
 
               <div className="flex flex-col gap-3 text-sm">
                 <a
-                  href="mailto:info@mawilliams.com"
+                  href="mailto:info@mawilliamsco.com"
                   className="text-[var(--color-brand-primary)] hover:opacity-70 transition"
                 >
-                  info@mawilliams.com
+                  info@mawilliamsco.com
                 </a>
 
                 <span className="text-[var(--color-text-secondary)]">
